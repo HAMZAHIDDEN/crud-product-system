@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+    <div class="cruds">
+        <!-- CRUD Operations -->
+         
+        <div class="head">
+            <h2>CRUD </h2>
+            <p>PRODUCT MANAGEMENT SYSTEM</p>
+        </div>
+        <!-- Input Fields -->
+        <div class="inputs">
+            <input type="text" id="title" placeholder="Enter Title">
+            <div class="prices">
+                <div class="prices-input">
+                    <input onkeyup="getTotal()"  type="number" id="price" name="price" placeholder="Enter Price">
+                    <input onkeyup="getTotal()" type="number" id="taxes" name="taxes" placeholder="Enter Taxes">
+                    <input onkeyup="getTotal()" type="number" id="ads" name="ads" placeholder="Enter Ads">
+                    <input onkeyup="getTotal()" type="number" id="discount" name="discount" placeholder="Enter Discount">
+                </div>
+                <div class="total">
+                    <h3>Total: <span id="total" >0 </span></h3>
+                </div>
+            </div>
+            <input type="number" id="count" name="count" placeholder="Enter Count">
+            <input type="text" id="category" name="category" placeholder="Enter Category">
+            <button id="submit">Create</button>
+        </div>
+        <!-- Output Display -->
+        <div class="outputs">
+            <div class="searchBlock">
+                <input onkeyup="searchData(this.value)" type="text" id="search" placeholder="Search ">
+                <div class="btnSearch">
+                    <button id="searchtitle" onclick="getSearchMood(this.id)">Search by Title</button>
+                    <button id="searchcategory" onclick="getSearchMood(this.id)">Search by Category</button>
+                </div>
+            </div>
+            <div id="deleteAll">
+                
+            </div>
+            <table>
+                <thead>
+                    <tr>
+                        <th>id</th>
+                        <th>Title</th>
+                        <th>Price</th>
+                        <th>Taxes</th>
+                        <th>Ads</th>
+                        <th>Discount</th>
+                        <th>Total</th>
+                        <th>Category</th>
+                        <th>update</th>
+                        <th>Delete</th>
+                        
+                    </tr>
+                </thead>
+                <tbody id="body">
+                    <tr>
+                        <td>1</td>
+                        <td>Product 1</td>
+                        <td>100</td>
+                        <td>10</td>
+                        <td>5</td>
+                        <td>10</td>
+                        <td>105</td>
+                        <td>Category 1</td>
+                        <td><button >Update</button></td>
+                        <td><button >Delete</button></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

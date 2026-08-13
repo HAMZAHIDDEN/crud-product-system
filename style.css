@@ -1,0 +1,137 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* why use it because it makes the width and height properties include padding and border */
+}
+
+body{
+    background-color: #555;
+    color: #fff;
+    font-family:system-ui;
+}
+
+.cruds{
+    width: 80%;
+    margin: auto;
+    text-align: center;
+}
+
+/* header */
+
+.head{
+    margin : 10px 0;
+    text-transform: uppercase;
+}
+
+/* Input of crud */
+
+input{
+    border:none;
+    background-color: #333;
+    color: #fff;
+    padding: 10px;
+    margin: 5px;
+    width: 100%;
+    border-radius: 5px;
+}
+
+input:focus{
+    background-color: #111;
+    transform: scale(1.02);
+}
+
+.prices-input{
+    display: flex;
+    justify-content: space-between;
+    margin: 5px 0;
+    width: 100%;
+}
+
+.total{
+    width: 100%;
+    margin: 5px;
+    /* background-color: #181fa6; */
+}
+
+.total h3{
+    width: 60%;
+    height: 39px;
+    padding: 7px;
+    margin :auto;
+    text-transform: uppercase;
+    /* background-color: #333; */
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+h3 span#total{
+    color: #fff;
+    background-color:#a00d02;
+}
+
+button{
+    border:none;
+    background-color: #000f44;
+    color: #fff;
+    padding: 10px;
+    margin: 5px;
+    width: 100%;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+button:hover{
+    background-color: #181fa6;
+    transform: scale(1.02);
+}
+
+
+/* output */
+.searchBlock .btnSearch{
+    display: flex;
+    justify-content: space-around;
+    margin: 10px 0;
+}
+
+#deleteAll button{
+    background-color: #6f0d06;
+}
+#deleteAll button:hover{
+    background-color: #d31a0de3;
+    transform: scale(1.02);
+}
+
+
+table{
+    width: 100%;
+    margin: 10px 0;
+    text-align: center;
+    border-collapse: collapse;
+}
+
+table th{
+    text-transform: uppercase;
+}
+
+th,td{
+    padding: 4px;
+    
+}
+
+.btn-update{
+    background-color: #005219;
+}
+.btn-update:hover{
+    background-color: #00a02b;
+    transform: scale(1.02);
+}
+
+
+.btn-delete{
+    background-color: #6f0d06;
+}
+
+.btn-delete:hover{
+    background-color: #d31a0de3;
+    transform: scale(1.02);
+}
